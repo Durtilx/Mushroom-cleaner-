@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mushroom-clearer",
+  "version": "${version}",
+  "name": "Mushroom Clearer",
+  "description": "Meteor addon: clears every red and brown mushroom (and optionally huge mushroom blocks) inside a Baritone selection. Baritone does the walking.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.example.mushroomaddon.MushroomAddon"]
+  },
+  "custom": {
+    "meteor-client:color": "200,60,60"
+  },
+  "depends": {
+    "java": ">=25",
+    "minecraft": "${mc_version}",
+    "meteor-client": "*"
+  }
+}
